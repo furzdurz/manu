@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Endless Mario Game</title>
+
+  <!-- Handy-Viewport & Querformat-Prefs -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="screen-orientation" content="landscape">
+  <meta name="x5-orientation" content="landscape">
+  <meta name="full-screen" content="yes">
+  <meta name="x5-fullscreen" content="true">
+  <meta name="browsermode" content="application">
+  <meta name="x5-page-mode" content="app">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="game" width="800" height="400"></canvas>
+
+  <!-- Sounds -->
+  <audio id="music" src="music.mp3" loop></audio>
+  <audio id="jumpSound" src="jump.mp3"></audio>
+  <audio id="coinSound" src="coin.mp3"></audio>
+  <audio id="gameOverSound" src="gameover.mp3"></audio>
+
+  <!-- Bilder -->
+  <img id="playerSprite" src="player.png" style="display:none;">
+  <img id="enemySprite" src="enemy.png" style="display:none;">
+  <img id="bgImage" src="background.png" style="display:none;">
+
+  <script src="game.js"></script>
+</body>
+</html>
